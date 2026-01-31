@@ -1,0 +1,36 @@
+# Game configuration constants
+CELL_SIZE = 20
+MAZE_WIDTH = 40
+MAZE_HEIGHT = 11
+SCREEN_WIDTH = MAZE_WIDTH * CELL_SIZE
+SCREEN_HEIGHT = MAZE_HEIGHT * CELL_SIZE
+
+# Colors
+BLACK = (0, 0, 0)
+YELLOW = (255, 255, 0)
+WHITE = (255, 255, 255)
+BLUE = (0, 0, 255)
+RED = (255, 0, 0)
+PINK = (255, 192, 203)
+CYAN = (0, 255, 255)
+ORANGE = (255, 165, 0)
+
+# Gameplay settings
+PACMAN_SPEED = 0.1
+GHOST_SPEED = 0.15
+POWER_MODE_DURATION = 8.0
+GHOST_AI_CHANCE = 0.3
+
+# Scoring
+PELLET_SCORE = 10
+POWER_PELLET_SCORE = 50
+GHOST_EAT_SCORE = 200
+
+# Starting positions
+PACMAN_START = (19, 8)
+GHOST_START_POSITIONS = [
+    (18, 5, RED),
+    (20, 5, PINK),
+    (19, 4, CYAN),
+    (19, 6, ORANGE)
+]
