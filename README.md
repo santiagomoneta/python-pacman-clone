@@ -1,4 +1,4 @@
-# Pac-Man Game
+# python-pacman-clone
 
 A classic Pac-Man game implementation in Python.
 
